@@ -1,0 +1,7 @@
+#+TITLE: Home
+#+OPTIONS: toc:nil
+* Home
+
+UML Simulator is a graphical tool to visualize a simulation of UML Model. It is a plugin for UML Designer.
+
+The plugin use a simulator which was developed by [[https://github.com/teodorov][Ciprian Teodorov]].
