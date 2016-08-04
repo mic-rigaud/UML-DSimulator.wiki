@@ -9,4 +9,4 @@ Then *Sample Category* -> *Simulation*.
 
 You will have a new view like this (you can change the position of the view):
 
-![img](img/plugin.png "plugin")
+<img/plugin.png =50x>
