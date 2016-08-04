@@ -30,11 +30,6 @@ Click on the house (or on the arrow next to the house). You will see all your pr
 <tr>
 <td class="org-left">If a representation of the project is not open the project couldn't be seen</td>
 </tr>
-
-
-<tr>
-<td class="org-left">&#xa0;</td>
-</tr>
 </tbody>
 </table>
 
@@ -96,3 +91,13 @@ During this execution, the simulator choose a random step every 1s. You can duri
 To stop this execution click on stop.
 
 ## Change the simulator
+
+The default simulator is not finished, so you have the possibility to change the simulator.
+
+To create your own simulator put an eye on the Developer Guide.
+
+First of all, you need to stop the default simulator. To do that click on the right top arrow and then on *Stop Simulator*.
+
+Then click on *Wait for a new Simulator*. You have 60s after close the popup message, to run this new simulator.
+
+If you want to reuse this default simulator, click on *restart default Simulator*.
