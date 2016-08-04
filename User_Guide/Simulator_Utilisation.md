@@ -94,3 +94,5 @@ By click on the top part you can manually do the execution. It is possible to do
 During this execution, the simulator choose a random step every 1s. You can during this execution choose manually the next step, but you have only 1s to do that.
 
 To stop this execution click on stop.
+
+## Change the simulator
