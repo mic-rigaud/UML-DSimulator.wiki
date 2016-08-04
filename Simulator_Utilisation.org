@@ -1,0 +1,19 @@
+
+#+TITLE: Simulator utilization
+#+OPTIONS: toc:nil
+
+* Simulator utilization
+
+Now you have created a good project you can use the simulator. (If you have not a valid project you can see the [[file:Get_Start.org][Getting started]] page)
+
+** Add the simulator view
+
+To begin you need to add the view of the simulator. Go on /Windows// /Show View// /Other.../ .
+Then /Sample Category/ -> /Simulation/.
+
+You will have a new view like this (you can change the position of the view):
+
+#+CAPTION: plugin
+#+ATTR_HTML: width="100px"
+#+ATTR_ORG: :witdh 20
+[[file:img/plugin.png]]
