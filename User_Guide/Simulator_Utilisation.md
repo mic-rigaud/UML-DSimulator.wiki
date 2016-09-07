@@ -5,7 +5,7 @@ Now you have created a good project you can use the simulator. (If you have not 
 ## Add the simulator view
 
 To begin you need to add the view of the simulator. Go on *Windows/* *Show View/* *Other&#x2026;* .
-Then *Sample Category* -> *Simulation*.
+Then *Simulation* -> *UML-DSimulator*.
 
 You will have a new view like this (you can change the position of the view):
 
@@ -19,16 +19,16 @@ Click on the house (or on the arrow next to the house). You will see all your pr
 
 
 <colgroup>
-<col  class="org-left" />
+<col  class="left" />
 </colgroup>
 <tbody>
 <tr>
-<td class="org-left">**Warning**:</td>
+<td class="left">**Warning**:</td>
 </tr>
 
 
 <tr>
-<td class="org-left">If a representation of the project is not open the project couldn't be seen</td>
+<td class="left">If a representation of the project is not open the project couldn't be seen</td>
 </tr>
 </tbody>
 </table>
@@ -68,16 +68,16 @@ By default, for a class the plugin show you states of all instances on the same 
 
 
 <colgroup>
-<col  class="org-left" />
+<col  class="left" />
 </colgroup>
 <tbody>
 <tr>
-<td class="org-left">**Warning**:</td>
+<td class="left">**Warning**:</td>
 </tr>
 
 
 <tr>
-<td class="org-left">Even if the plugin can accept multiple instances, the simulator is not yet well adapted for that.</td>
+<td class="left">Even if the plugin can accept multiple instances, the simulator is not yet well adapted for that.</td>
 </tr>
 </tbody>
 </table>
